@@ -13,7 +13,7 @@
 ## Локальный запуск
 Откройте файл index.html двойным кликом в браузере.
 
-После публикации замените домен https://kofeteh-volgatech.ru/ в index.html (canonical/OG/JSON-LD), 
+После публикации замените домен https://xec24.github.io/project/ в index.html (canonical/OG/JSON-LD), 
 кobots.txt и sitemap.xml на фактический URL.
 
 ## Проверка
